@@ -102,9 +102,9 @@ export default function Reasons() {
   return (
     <section id="reasons" className="relative px-6 py-24 md:py-32">
       <SectionTitle
-        eyebrow="Reasons"
-        title="Why I Love You"
-        subtitle="I could keep going, but the page would never end."
+        eyebrow="A Few Things I Remember"
+        title="What Made You Special"
+        subtitle="There were so many little things about you that made our time together special."
       />
 
       <motion.ul

@@ -4,7 +4,7 @@ import { FaHeart } from 'react-icons/fa'
 import { useTypewriter } from '../hooks/useTypewriter'
 
 const LINE_ONE = 'You are my favorite person.'
-const LINE_TWO = 'Happy Birthday, My Princess ❤️'
+const LINE_TWO = 'Happy Birthday, My Junior Mam ❤️'
 const PARAGRAPH =
   "I hope this year brings you endless happiness, beautiful memories, and every dream you've wished for. Thank you for making my life brighter every single day."
 

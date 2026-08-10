@@ -5,7 +5,7 @@ import { fadeUp, inViewOnce, stagger } from '../lib/motion'
 import { useCountUp } from '../hooks/useCountUp'
 
 const STATS = [
-  { label: 'Days Together', value: 365, suffix: '+', emoji: '📅', tint: '#ff2d78' },
+  { label: 'Days Together', value: 1267, suffix: '+', emoji: '📅', tint: '#ff2d78' },
   { label: 'Laughs Shared', value: 4820, suffix: '', emoji: '😄', tint: '#e8b4a0' },
   { label: 'Memories Made', value: 1200, suffix: '+', emoji: '📸', tint: '#a855f7' },
   { label: 'Dreams Ahead', value: 999, suffix: '+', emoji: '🌙', tint: '#c9b6ff' },

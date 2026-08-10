@@ -7,7 +7,7 @@ import Sparkles from './Sparkles'
 import MagneticButton from './ui/MagneticButton'
 import { SILK } from '../lib/motion'
 
-const HEADING = 'Happy Birthday, My Love'
+const HEADING = 'Happy Birthday, Junior Mam'
 
 /** Per-word entrance so the headline assembles rather than simply appearing. */
 const wordVariants = {
@@ -137,7 +137,7 @@ export default function Hero({ onOpenHeart }) {
           transition={{ delay: 1.35, duration: 1, ease: SILK }}
           className="mx-auto mt-7 max-w-2xl font-serif text-xl leading-relaxed text-warm-white/75 italic sm:text-2xl md:text-[1.7rem]"
         >
-          You are the most beautiful part of my life.
+        You were the most beautiful chapter of my life.
         </motion.p>
 
         {/* Divider */}

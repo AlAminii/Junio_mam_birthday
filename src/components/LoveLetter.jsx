@@ -9,8 +9,6 @@ const LETTER = `My dearest Joyeata Chakraborty Nabonita,
 
 Happy Birthday! I hope you have a wonderful day today. Wishing you success in every step of your life, and may you always stay healthy and happy.
 
-Write your personal message here...
-
 Forever yours,`
 
 export default function LoveLetter() {

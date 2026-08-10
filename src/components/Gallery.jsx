@@ -9,7 +9,8 @@ import PhotoModal from './ui/PhotoModal'
  */
 const PHOTOS = [
   {
-    src: 'https://i.ibb.co.com/pvqg10QD/mam1.jpg',
+    src: 'https://i.ibb.co.com/rGp5Kk1B/mam3.jpg',
+
     title: 'The First Smile',
     caption: 'Where everything quietly began.',
     emoji: '🌸',
@@ -25,7 +26,7 @@ const PHOTOS = [
     to: '#b3624a',
   },
   {
-    src: 'https://i.ibb.co.com/rGp5Kk1B/mam3.jpg',
+  src: 'https://i.ibb.co.com/pvqg10QD/mam1.jpg',
     title: 'Us, Laughing',
     caption: 'My favourite sound in the world.',
     emoji: '💫',

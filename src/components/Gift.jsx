@@ -136,7 +136,7 @@ export default function Gift() {
               transition={{ duration: 1, delay: 0.7, ease: [0.16, 1, 0.3, 1] }}
               className="text-romance animate-gradient-pan mt-14 font-script text-5xl leading-tight sm:text-6xl"
             >
-              I Love You ❤️
+              Enjoy your every moment ❤️
             </motion.p>
           )}
         </AnimatePresence>

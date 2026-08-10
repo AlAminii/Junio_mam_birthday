@@ -97,7 +97,7 @@ export default function GrandFinale() {
           transition={{ duration: 1.6, delay: 0.5, ease: [0.16, 1, 0.3, 1] }}
           className="text-romance animate-gradient-pan mt-8 font-display text-[2.6rem] leading-[1.08] font-bold tracking-tight drop-shadow-[0_0_60px_rgba(255,45,120,0.45)] sm:text-7xl md:text-[5.5rem]"
         >
-          I Love You Forever
+        A Beautiful Chapter, Once Ours
         </motion.h2>
 
         <motion.div
@@ -127,8 +127,7 @@ export default function GrandFinale() {
               transition={{ duration: 1.2, delay: 2, ease: [0.16, 1, 0.3, 1] }}
               className="mx-auto mt-12 max-w-xl font-serif text-lg leading-relaxed text-warm-white/60 italic sm:text-xl"
             >
-              Made by hand, with every bit of heart I have — for you, today and
-              every day after.
+           Some stories don't last forever, but that doesn't make them any less beautiful. Thank you for being a part of mine.
             </motion.p>
           )}
         </AnimatePresence>
