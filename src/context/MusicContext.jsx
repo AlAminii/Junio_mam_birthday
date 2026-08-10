@@ -20,7 +20,7 @@ const FADE_STEP_MS = 60
  * autoplay, and a surprise site that silently fails to load audio is worse
  * than one that waits to be asked.
  */
-export function MusicProvider({ children, src = '/music/romantic.mp3' }) {
+export function MusicProvider({ children, src = "/music/music.mp3.mpeg" }) {
   const audioRef = useRef(null)
   const fadeRef = useRef(null)
   const [isPlaying, setIsPlaying] = useState(false)
