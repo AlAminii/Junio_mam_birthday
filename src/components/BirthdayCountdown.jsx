@@ -86,10 +86,17 @@ export default function BirthdayCountdown({ onEnter }) {
     return () => clearInterval(id)
   }, [target])
 
+  // const handleEnter = () => {
+  //   popConfetti({ x: 0.5, y: 0.62 })
+  //   onEnter()
+  // }
+
   const handleEnter = () => {
-    popConfetti({ x: 0.5, y: 0.62 })
-    onEnter()
-  }
+  if (!isToday) return
+
+  popConfetti({ x: 0.5, y: 0.62 })
+  onEnter()
+}
 
   return (
     <motion.div
