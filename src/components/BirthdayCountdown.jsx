@@ -102,8 +102,8 @@ export default function BirthdayCountdown({ onEnter }) {
     <motion.div
       initial={{ opacity: 0 }}
       animate={{ opacity: 1 }}
-      exit={{ opacity: 0, scale: 1.06, filter: 'blur(14px)' }}
-      transition={{ duration: 0.9, ease: [0.16, 1, 0.3, 1] }}
+      exit={{ opacity: 0, scale: 1.06, filter: 'blur(120px)' }}
+      transition={{ duration: 0, ease: [0.16, 1, 0.3, 1] }}
       className="fixed inset-0 z-50 flex flex-col items-center justify-center overflow-y-auto px-6 py-16 text-center"
       role="dialog"
       aria-label="Birthday countdown"
