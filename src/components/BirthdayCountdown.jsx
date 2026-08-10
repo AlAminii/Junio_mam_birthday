@@ -173,7 +173,7 @@ export default function BirthdayCountdown({ onEnter }) {
         </span>
         <span className="relative flex items-center gap-3 font-sans text-xs font-semibold tracking-[0.3em] text-warm-white uppercase sm:text-sm">
           <FaHeart className="text-sm" aria-hidden="true" />
-          {isToday ? 'Open your surprise' : 'Peek early'}
+          {isToday ? 'Open your surprise' : 'Open 15th August'}
         </span>
       </motion.button>
 
@@ -183,7 +183,7 @@ export default function BirthdayCountdown({ onEnter }) {
         transition={{ duration: 1, delay: 1.4 }}
         className="mt-7 font-sans text-[0.55rem] tracking-[0.3em] text-warm-white/35 uppercase"
       >
-        {isToday ? 'made only for you' : "you don't have to wait — go on"}
+      
       </motion.p>
     </motion.div>
   )
